@@ -1,0 +1,69 @@
+$poppinsFont: "Poppins", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$interFont: "Inter", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+$mainBackgroundColor: #0F172A;
+$primaryTextColor: #FFFFFF;
+$secondaryTextColor: #CBD5E1;
+$emphasisColor: #EF4444;
+$actionsColor: #4BC0FF;
+$borderColor: #334155;
+
+%headers {
+    margin: 20px 0;
+    color: $primaryTextColor;
+    font-family: $poppinsFont;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: $interFont;
+    color: $secondaryTextColor;
+}
+
+html,
+body {
+    background: $mainBackgroundColor;
+
+    &::-webkit-scrollbar {
+        width: 7px;
+
+        &-track {
+            background: $mainBackgroundColor;
+        }
+
+        &-thumb {
+            background-color: $borderColor;
+            border-radius: 5px;
+
+            &:hover {
+                background-color: $actionsColor;
+            }
+        }
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    @extend %headers;
+}
+
+h2 {
+    @extend %headers;
+}
+
+h3 {
+    margin: 50px 0 20px;
+    @extend %headers;
+}
+
+button {
+    color: $primaryTextColor;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}

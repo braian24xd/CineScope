@@ -1,0 +1,82 @@
+.container {
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1264px;
+}
+
+.header {
+    .container {
+        @include flexBox(space-between, center);
+    }
+
+    &__search {
+        padding: 0 10px;
+        width: 350px;
+        height: 40px;
+        border: none;
+        border-radius: 5px;
+        background: $borderColor;
+    }
+
+    &__nav {
+        @include flexBox(flex-start, center);
+    }
+}
+
+.explore {
+
+    .button__img {
+        position: absolute;
+        top: 35%;
+        box-shadow: 1px 1px 1px $borderColor;
+
+        &.prev {
+            left: 10px;
+        }
+
+        &.next {
+            right: 10px;
+        }
+    }
+
+    h3 {
+        display: block;
+    }
+    &__category {
+        position: relative;
+    }
+}
+
+.footer {
+    &__content {
+        @include flexBox(space-between, flex-start);
+
+        &--mark {
+            width: 400px;
+
+            p {
+                margin-top: 10px;
+            }
+        }
+
+        &--nav {
+            
+            nav {
+                margin-top: 10px;
+                @include flexBox(flex-start, flex-start);
+                flex-direction: column;
+                gap: 10px;
+            }
+
+        }
+    }
+
+    &__divisor {
+        margin: 20px 0;
+        border-color: $borderColor;
+    }
+
+    &__copy {
+        text-align: center;
+    }
+}

@@ -1,0 +1,8 @@
+@mixin flexBox ($justifyContent, $alignItems){
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+    justify-content: $justifyContent;
+    align-items: $alignItems;
+}
